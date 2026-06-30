@@ -90,6 +90,11 @@ Your organization has to <b>earn its way to an effective architecture practice</
 <div class="author">-Gregor Hophe</div>
 </div>
 
+<div class="favorite-quote">
+Software architecture is a set of design decisions about any system that keep implementors and maintainers from exercising <b>needless creativity</b>.
+<div class="author">-Desmond D’Souza &amp; Alan Cameron Wills</div>
+</div>
+
 # Complexity
 
 <div class="favorite-quote">
@@ -140,4 +145,27 @@ Architecture is just a collective hunch, a <b>shared hallucination</b>, an asser
 <div class="favorite-quote">
 Architectural decisions are design decisions that are <b>hard to make</b> or <b>costly to change</b>.
 <div class="author">-Olaf Zimmermann</div>
+</div>
+ 
+# Standard Definitions
+ 
+<div class="favorite-quote">
+Software architecture is <b>the structure</b> of the components of a system, their <b>interrelationships</b>, and <b>principles and guidelines</b> governing their design and evolution over time.
+<div class="author">-David Garlan &amp; Dewayne Perry</div>
+</div>
+ 
+<div class="favorite-quote">
+Software architecture is the set of structures needed to <b>reason about the system</b>, which comprises software elements, relations among
+them, and properties of both.
+<div class="author">-Clements et al</div>
+</div>
+
+<div class="favorite-quote">
+The software architecture of a program or computing system is <b>the structure</b> or structures of the system, which comprise software elements, the <b>externally visible properties</b> of those elements, and <b>the relationships</b> among them. 
+<div class="author">-Bass, Clements, Kazman</div>
+</div>
+
+<div class="favorite-quote">
+Software architecture is <b>fundamental organization</b> of a system, embodied in its components, their <b>relationships</b> to each other and the environment, and <b>the principles governing</b> its design and evolution. 
+<div class="author">-ANSI/IEEE Std 1471-2000</div>
 </div>
