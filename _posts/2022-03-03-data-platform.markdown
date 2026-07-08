@@ -379,7 +379,7 @@ Architectural data shouldn’t be restricted to a select few. When you give team
 
 Curated data that sits unused is a wasted effort. Your analytics must be incorporated into **actual decision-making processes**—in design reviews, strategy sessions, prioritization meetings, and product planning. Good architecture is informed by data.
 
-### Built Like a Map
+### Built Maps
 
 The best metaphor for this type of analytics is a **map**. A good map provides **orientation** in a complex landscape. It shows where the treasure is and warns you of where dangers lie. Your architectural data should do the same—helping people understand:
 
@@ -393,6 +393,43 @@ The best metaphor for this type of analytics is a **map**. A good map provides *
 Like real maps, it should have **layers**—views that reveal **different dimensions** of your systems: performance, quality, dependencies, cost, ownership, activity, and more.
 
 By meeting these requirements, **Lightweight Architectural Analytics** becomes more than just a tool; it becomes a **strategic capability**—something that makes your entire organization smarter, faster, and more aligned.
+
+
+### Do Not Confure Maps With Dashboards
+
+When creating Lightweight Architectural Analytics, it is easy to mix up two related but different things: **maps** and **dashboards**. Both are helpful. Both can show data. Both can help make better decisions. But they have different roles.
+
+A **map** helps people understand the overall situation. It usually **does not focus on one specific goal** and is useful for many purposes. A good architecture map helps people explore what is there, how systems connect, where teams are working, where dependencies are forming, and where things are getting complicated. It helps people get their bearings. It helps people see the big picture before choosing a direction.
+
+A **dashboard**, on the other hand, usually **focuses on specific goals**. It is designed to help people work toward certain results. A dashboard highlights the key measures that matter for that goal: reliability, cost reduction, migration progress, platform usage, risk reduction, security status, and delivery performance. It helps people follow progress, spot problems, and adjust their actions.
+
+<br>
+
+<img src="assets/images/figures/maps-and-dashboards.png" style="padding: 4px; padding-top: 8px; padding-bottom: 8px; box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px; margin-bottom: 6px">  
+**Figure 7:** *Maps provide orientation and context; dashboards help people move toward specific goals.*
+
+
+This difference is important because using one as if it were the other leads to bad results.
+
+If you use a **map like a dashboard**, you might fill it with targets, color-coded indicators, rankings, and pressure to perform. This can make people stop exploring. They focus on the visible numbers instead of understanding the bigger picture. A map should encourage curiosity, not just judgment.
+
+If you use a **dashboard like a map**, you might give too much background and not enough clear guidance. People may find many interesting details but still not know what to do. A dashboard should make the goal clear. It should help people see what success looks like and what needs fixing.
+
+In practice, the two should work together.
+
+A map can help people **set better goals**. For example, an architecture map might show duplicated platforms, cost-increasing cloud areas, overlooked systems, or weak dependencies. These insights can lead to clear improvement goals.
+
+A dashboard can then show **what success looks like** for one of those goals. If the goal is to cut cloud waste, the dashboard might focus on cost trends, unused resources, who owns what, and chances to save money. If the goal is to update an old system, the dashboard might focus on migration progress, leftover dependencies, team ownership, and risks.
+
+The map also gives **background information** for the dashboard. Without this background, dashboard numbers can be confusing. A high-cost service might be wasteful or very important to the business. A repository with many changes might be unstable or a healthy product being actively worked on. The map helps explain the numbers before people take action.
+
+A useful rule of thumb is:
+
+> Use maps to understand the landscape. Use dashboards to move toward a goal.
+
+For Lightweight Architectural Analytics, this means you should purposely build both types of views. Make maps that are complete, detailed, and open to exploration. Make dashboards that are focused, goal-specific, and designed to help take action. Do not try to make one tool do both jobs well.
+
+When teams, and leaders understand this difference, they are less likely to **misuse architectural analytics**. They can first get their bearings with maps, then use dashboards to guide focused changes. This combination keeps architecture both realistic and linked to important actions.
 
 <br>
 ## Tips for Building Lightweight Architectural Analytics
