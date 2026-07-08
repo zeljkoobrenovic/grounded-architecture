@@ -198,6 +198,29 @@ Golden Paths matter because they connect architecture, platform work, and commun
 
 When done well, Golden Paths reduce fragmentation without creating rigidity. They improve **uniformity, efficiency, and reliability** by making the preferred route well-supported, secure, and easy to use. They do not remove choice entirely, but they make the default choice good enough that most teams will take it voluntarily.
 
+
+## Architecture and Platform Teams
+
+In many organizations, architecture teams and platform teams work together. Architecture teams help decide **what goals the organization should aim for**: the rules, methods, standards, and measurements that guide technology choices. Platform teams help make those goals easier to reach by offering reusable tools, clear paths, automation, software, and shared services.
+
+The relationship should not go only one way. Architecture teams should **share** organizational priorities, design rules, and common development needs with platform teams. Platform teams should then turn those ideas into useful tools that make work easier for development teams. In return, how platforms are used, developer feedback, delivery delays, and operational information should guide both architecture and platform priorities.
+
+Development teams are at the heart of this relationship. Architecture teams may **expect** certain results from development teams, like better reliability, improved security, less technical debt, or closer following of shared standards. But these goals become much more achievable when platform teams **support** development teams with the right tools, templates, systems, and best practices.
+
+This creates a simple but powerful operating model:
+
+* **Architecture teams mandate outcomes.** They define the principles, practices, and metrics that express what “good” looks like.
+* **Platform teams make those outcomes easier to achieve.** They turn architectural intent into practical capabilities that teams can adopt.
+* **Development teams provide feedback and reality checks.** Their day-to-day experience shows whether the architecture and platform are helping or creating friction.
+
+The goal is not for architecture to become a control function or for platforms to become a dumping ground for every shared concern. The goal is a productive loop: architecture clarifies direction, platforms reduce the cost of following that direction, and development teams validate whether the model works in practice.
+
+![](assets/images/figures/architecture-platform-teams.png)
+**Figure 3:** *Architecture teams mandate outcomes, while platform teams make those outcomes easier to achieve. Credit: Gregor Hohpe*
+
+<br>
+
+
 ## Guided Autonomy and Privileged Autonomy
 
 I believe in team autonomy, but autonomy will not work without proper support. That's why I use two modes: **Guided Autonomy** and **Privileged Autonomy**.

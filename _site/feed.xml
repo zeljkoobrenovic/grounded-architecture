@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-07-08T14:54:26+02:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Grounded Architecture: Redefining IT Architecture Practice</title><subtitle></subtitle><entry><title type="html">TL;DR Experimental Podcast</title><link href="http://localhost:4000/podcast" rel="alternate" type="text/html" title="TL;DR Experimental Podcast" /><published>2021-10-21T22:12:01+02:00</published><updated>2021-10-21T22:12:01+02:00</updated><id>http://localhost:4000/podcast</id><content type="html" xml:base="http://localhost:4000/podcast"><![CDATA[<p><img style="margin-top: -20px; width: 100%; height: 400px; object-fit: cover" src="assets/images/istock/iStock-1409652094.jpg" /></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-07-08T15:32:11+02:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Grounded Architecture: Redefining IT Architecture Practice</title><subtitle></subtitle><entry><title type="html">TL;DR Experimental Podcast</title><link href="http://localhost:4000/podcast" rel="alternate" type="text/html" title="TL;DR Experimental Podcast" /><published>2021-10-21T22:12:01+02:00</published><updated>2021-10-21T22:12:01+02:00</updated><id>http://localhost:4000/podcast</id><content type="html" xml:base="http://localhost:4000/podcast"><![CDATA[<p><img style="margin-top: -20px; width: 100%; height: 400px; object-fit: cover" src="assets/images/istock/iStock-1409652094.jpg" /></p>
 <div style="font-size: 70%; margin-top: -16px; color: grey; margin-bottom: 12px">
 Image by <a target="_blank" href="https://www.istockphoto.com/en/portfolio/gorodenkoff">gorodenkoff</a> from <a target="_blank" href="https://www.istockphoto.com/">iStock</a>
 </div>
@@ -2490,6 +2490,29 @@ Image by engineering.atspotify.com
 <p>Golden Paths matter because they connect architecture, platform work, and community practice. They give guilds and central teams something practical to build, improve, and support together. Instead of merely discussing best practices, teams can turn those practices into reusable defaults that are easier to adopt than to ignore.</p>
 
 <p>When done well, Golden Paths reduce fragmentation without creating rigidity. They improve <strong>uniformity, efficiency, and reliability</strong> by making the preferred route well-supported, secure, and easy to use. They do not remove choice entirely, but they make the default choice good enough that most teams will take it voluntarily.</p>
+
+<h2 id="architecture-and-platform-teams">Architecture and Platform Teams</h2>
+
+<p>In many organizations, architecture teams and platform teams work together. Architecture teams help decide <strong>what goals the organization should aim for</strong>: the rules, methods, standards, and measurements that guide technology choices. Platform teams help make those goals easier to reach by offering reusable tools, clear paths, automation, software, and shared services.</p>
+
+<p>The relationship should not go only one way. Architecture teams should <strong>share</strong> organizational priorities, design rules, and common development needs with platform teams. Platform teams should then turn those ideas into useful tools that make work easier for development teams. In return, how platforms are used, developer feedback, delivery delays, and operational information should guide both architecture and platform priorities.</p>
+
+<p>Development teams are at the heart of this relationship. Architecture teams may <strong>expect</strong> certain results from development teams, like better reliability, improved security, less technical debt, or closer following of shared standards. But these goals become much more achievable when platform teams <strong>support</strong> development teams with the right tools, templates, systems, and best practices.</p>
+
+<p>This creates a simple but powerful operating model:</p>
+
+<ul>
+  <li><strong>Architecture teams mandate outcomes.</strong> They define the principles, practices, and metrics that express what “good” looks like.</li>
+  <li><strong>Platform teams make those outcomes easier to achieve.</strong> They turn architectural intent into practical capabilities that teams can adopt.</li>
+  <li><strong>Development teams provide feedback and reality checks.</strong> Their day-to-day experience shows whether the architecture and platform are helping or creating friction.</li>
+</ul>
+
+<p>The goal is not for architecture to become a control function or for platforms to become a dumping ground for every shared concern. The goal is a productive loop: architecture clarifies direction, platforms reduce the cost of following that direction, and development teams validate whether the model works in practice.</p>
+
+<p><img src="assets/images/figures/architecture-platform-teams.png" alt="" />
+<strong>Figure 3:</strong> <em>Architecture teams mandate outcomes, while platform teams make those outcomes easier to achieve. Credit: Gregor Hohpe</em></p>
+
+<p><br /></p>
 
 <h2 id="guided-autonomy-and-privileged-autonomy">Guided Autonomy and Privileged Autonomy</h2>
 
