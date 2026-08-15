@@ -24,7 +24,7 @@ Image by <a target="_blank" href="https://www.istockphoto.com/en/portfolio/ko_or
 >
 > * **Lightweight Architectural Analytics** creates **a complete, up-to-date picture** of critical elements of the organization's technology landscape. 
 > * Such analytics provides **an architecture-centric view of data** based on source code analyses, cloud billing reports, vibrancy reports, and incident tickets.
-> * To facilitate **Lightweight Architectural Analytics**, I have been creating **open-source tools** that help derive architectural insights from data sources such as source code repositories. Check out [architecture dashboard examples](https://zeljkoobrenovic.github.io/grounded-architecture-dashboard-examples/) and [Sokrates](https://sokrates.dev).
+> * To facilitate **Lightweight Architectural Analytics**, I have been creating **open-source tools** that help derive architectural insights from data sources such as source code repositories. Check out [architecture dashboard examples](https://zeljkoobrenovic.github.io/grounded-architecture-dashboard-examples/), [lightweight data explorers](https://zeljkoobrenovic.github.io/lightweight-data-explorers/start/index.html) and [Sokrates](https://sokrates.dev).
 <style>
  .quote {
      border-left: 8px solid #d9ead3;
