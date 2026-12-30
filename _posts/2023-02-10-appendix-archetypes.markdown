@@ -28,6 +28,7 @@ Image by <a target="_blank" href="https://www.istockphoto.com/en/portfolio/IIIer
 > * **Gregor Hohpe’s Movie Star Architects**: Uses movie metaphors to critique unrealistic expectations placed on IT architects, advocating for flexible and grounded leadership.
 > * **Gergely Orosz’s Software Architect Archetypes**: Identifies a spectrum of software architect types, from theoretical thinkers to hands-on coders, each with distinct strengths and potential pitfalls.
 > * **TOGAF View**: Categorizes architects based on their focus areas—enterprise, business, data, application, technology, and security—ensuring alignment with business and technical goals.
+> * **Forward Deployed Engineer**: A related, field-based engineering role that works directly with customers to get solutions into production.
 <style>
  .quote {
      border-left: 8px solid #d9ead3;
@@ -202,11 +203,26 @@ In **TOGAF (The Open Group Architecture Framework)**, architects are categorized
 
 
 <br>
+## Forward Deployed Engineer
+
+Sources: [What are Forward Deployed Engineers?](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) by Gergely Orosz and [There are two completely different roles called 'FDE'](https://www.cio.com/article/4206312/there-are-two-completely-different-roles-called-fde.html) by Kabir Sial
+
+The Forward Deployed Engineer (FDE) is not an architect archetype in the traditional sense, but it overlaps with hands-on architecture work. Pioneered by Palantir and now popular with AI companies, the role places engineers with customers to get solutions working in production. Kabir Sial distinguishes two variants:
+
+1. **The Product Builder**: Discovers what the customer needs and builds the software to solve it. The potential pitfall is highly custom work that is hard to maintain and distracts from the core product.
+
+2. **The Platform Operator**: Configures and deploys an existing product and drives its adoption. This variant is close to established solutions engineering and customer success roles.
+
+For how architects can learn from this way of working, see [Preparing for the AI Future](ai-future).
+
+<br>
 ## To Probe Further
 
 * [Will Larson's Guides / Staff archetypes](https://staffeng.com/guides/staff-archetypes/)
 * [Gregor Hohpe's Movie Star Architects](https://www.enterpriseintegrationpatterns.com/ramblings/88_moviestararchitects.html)
 * [Software Architect Archetypes](https://newsletter.pragmaticengineer.com/p/software-architect-archetypes)
 * [The TOGAF Standard](https://www.opengroup.org/togaf)
+* [What are Forward Deployed Engineers, and why are they so in demand?](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers)
+* [There are two completely different roles called 'FDE'](https://www.cio.com/article/4206312/there-are-two-completely-different-roles-called-fde.html)
 
 <br>

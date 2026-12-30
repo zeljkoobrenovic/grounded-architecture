@@ -32,6 +32,7 @@ Image by <a target="_blank" href="https://www.istockphoto.com/en/portfolio/imagi
 > * IT architects must evolve from **diagram-makers to decision-makers**.
 > * **AI amplifies productivity** but demands **more human leadership**.
 > * **Agency, judgment, and persuasion** will define architectural impact.
+> * **Forward Deployed Engineers** show the value of working in the field; architects help turn local solutions into **shared capabilities**.
 
 <style>
  .quote {
@@ -198,6 +199,52 @@ Architecture should always connect technology with people, outcomes, and change.
 
 
 <br>
+## Architecture in the Field: Learning from Forward Deployed Engineers
+
+One role that has become popular in the AI era is the **Forward Deployed Engineer (FDE)**. Gergely Orosz [describes the FDE](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) as a software engineer who alternates between being embedded with customer teams and working with core product engineering teams. Palantir pioneered the role, and AI companies such as OpenAI have since adopted it.
+
+The title is still unsettled. Kabir Sial, a former Palantir FDE, [argues](https://www.cio.com/article/4206312/there-are-two-completely-different-roles-called-fde.html) that it covers two different jobs: a **product builder**, who discovers what a customer needs and builds it, and a **platform operator**, who configures an existing product and makes it work for the customer. When you hear "we need FDEs," first ask which of the two is meant.
+
+I am less interested in the title than in the way of working. AI makes it easy to build an impressive demo. Making AI useful in a real organization is harder: it has to work with messy data, legacy systems, security constraints, and people who may not trust it. Much of that knowledge only becomes visible when you work next to the people who have the problem.
+
+### Architecture Is Part of the Job
+
+Ed Donner's [AI FDE course](https://edwarddonner.com/2026/10/14/ai-fde-the-forward-deployed-engineer-agentic-ai-architect/) offers a useful view of how the role connects to architecture. Its three weeks form a progression:
+
+1. **Become an AI Engineer**: work with models, agents, and coding tools.
+2. **Become an AI Architect**: design for evaluation, observability, memory, durable state, and human oversight.
+3. **Become an AI FDE**: add security, guardrails, enterprise integration, and production deployment.
+
+I read this progression as a reminder that architecture is a step toward field work, not a step away from it. Someone who puts AI agents into a live business process makes architectural decisions every day, whatever their job title says.
+
+### Deep in One Context, Connected Across Many
+
+FDEs and grounded architects share many skills, but they look at the organization from different positions:
+
+| | **Forward Deployed Engineer** | **Grounded Architect** |
+|---|---|---|
+| **Scope** | One customer or problem at a time | Many teams, systems, and decisions |
+| **Main result** | A working solution in production | Better decisions and coherence across solutions |
+| **Typical risk** | One-off solutions that are hard to maintain | Distance from everyday reality |
+
+Each role helps to correct the typical risk of the other. Field work keeps architects honest. Architecture keeps field work from becoming a collection of disconnected solutions, each with its own integrations, security model, and agent tooling.
+
+### Closing the Loop
+
+The most valuable part of the FDE model is the **feedback loop**: solve a real problem, learn from it, and turn what repeats into a shared capability. The loop does not close by itself. In a 2026 update to his article, Orosz observes that most FDEs do not seem to contribute back to platforms. He also reports that the company Ramp warns its FDEs about the "octopus": a core platform with many custom tentacles to maintain.
+
+This is where architects can help. The same loop applies inside an organization, where the "customers" are business units and product teams:
+
+* **Deploy**: Join a team for a limited time to solve an important problem together, as in the [Guided Autonomy](operating-model-principles) mode. Build, don't just advise.
+* **Harvest**: Record what was learned, including which integrations, controls, and evaluations other teams are likely to need.
+* **Generalize**: When a pattern repeats, work with platform teams to turn it into a [Golden Path](operating-model-principles). Leave truly local solutions local.
+* **Hand over**: Agree at the start who will own the solution when the deployment ends.
+
+**Example:** Imagine an architect who joins a claims-handling team for six weeks to help put an AI assistant into production. The team gets a working assistant. The organization gets something more durable: a tested way to connect agents to customer data, an approval step for risky actions, and a set of evaluations that the next team can reuse.
+
+Not every architect needs to become an FDE, and renaming architects will not change how they work. But every architect can ask when they last helped a team take something all the way to production.
+
+<br>
 ## Leading into the AI Future: Applying the Leader-Leader Model
 
 As we move deeper into the era of agentic AI, it's not just our tools that must evolve—our leadership models must adapt as well. One powerful framework for navigating this transformation is David Marquet's **Leader-Leader model**, which we’ve explored in [our leadership section](leadership).
@@ -250,6 +297,9 @@ That is also the connection back to the rest of the manuscript. The more powerfu
 <br>
 ## To Probe Further
 * [Use the AI Transition Period to Transition Your Career](https://jakobnielsenphd.substack.com/p/ai-transition-career-transition), by Jakob Nielsen, 2025
+* [What are Forward Deployed Engineers, and why are they so in demand?](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers), by Gergely Orosz, 2025
+* [There are two completely different roles called 'FDE'](https://www.cio.com/article/4206312/there-are-two-completely-different-roles-called-fde.html), by Kabir Sial, 2026
+* [AI FDE: The Forward Deployed Engineer & Agentic AI Architect](https://edwarddonner.com/2026/10/14/ai-fde-the-forward-deployed-engineer-agentic-ai-architect/), course resources by Ed Donner, 2026
 
 <br> 
 ## Questions to Consider
@@ -259,3 +309,4 @@ Use the following questions to consider how AI is changing your role and which c
 * *How are you preparing to guide AI-generated outputs with human context?*
 * *When was the last time you had to convince a non-technical stakeholder to back an architecture choice?*
 * *How would you reframe a technical decision in business terms?*
+* *When did you last work alongside a team until its solution was in production? What did you learn that other teams could reuse?*
